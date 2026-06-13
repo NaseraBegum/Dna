@@ -85,6 +85,7 @@ Open the application in your browser:
 http://localhost:5000
 ```
 
+---
 
 ## Project Modules
 
@@ -112,6 +113,7 @@ Generates personalized health suggestions based on analysis results.
 
 Displays analytical results through reports and visualizations.
 
+---
 
 ## System Architecture
 
@@ -125,6 +127,7 @@ The system follows a multi-layer architecture consisting of:
 
 This architecture ensures scalability, maintainability, and secure handling of healthcare-related data.
 
+---
 
 ## Objectives
 
@@ -135,6 +138,7 @@ This architecture ensures scalability, maintainability, and secure handling of h
 * Encourage early detection and risk assessment.
 * Ensure secure handling of sensitive health information.
 
+---
 
 ## Future Enhancements
 
@@ -146,6 +150,9 @@ This architecture ensures scalability, maintainability, and secure handling of h
 * Doctor and Genetic Counselor Integration
 * Real-Time Health Monitoring Features
 
+
+
+---
 
 ## Author
 
