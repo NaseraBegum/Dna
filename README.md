@@ -151,13 +151,3 @@ This architecture ensures scalability, maintainability, and secure handling of h
 * Real-Time Health Monitoring Features
 
 
-
----
-
-## Author
-
-**Nasera Begum**
-
-Bachelor of Technology (Information Technology)
-
-Final Year Academic Project
